@@ -1,0 +1,1972 @@
+{
+  "glm32": {
+    "bf16": {
+      "record": "nine-full-bf16-20261112T100220.246646Z",
+      "macro": 0.8150212441777104,
+      "metrics": {
+        "mmlu": 0.7973935336846604,
+        "cmmlu": 0.8322396822655848,
+        "gsm8k": 0.8673237300985596,
+        "hellaswag": 0.8447520414260108,
+        "piqa": 0.8378672470076169,
+        "winogrande": 0.7932123125493291,
+        "boolq": 0.8914373088685015,
+        "arc_easy": 0.8455387205387206,
+        "arc_challenge": 0.6254266211604096
+      },
+      "macro_delta_pp": 0.0,
+      "macro_delta_ci95_pp": [
+        0.0,
+        0.0
+      ],
+      "scoring_seconds": 9342.413891218137,
+      "correct": 38665,
+      "decision_sha256": {
+        "mmlu_abstract_algebra": "c0e017cd91ec7cdc1e814f55795b3c7bb512e7e1a6827f67090c4acd3b654650",
+        "mmlu_anatomy": "272b9e1f4cc6f0478de959e7e9d57a999cfb78a3457396ce856aa0e78469a13e",
+        "mmlu_astronomy": "5367b868364f5da00bb65380718e43e89786dad02cce382713844f4a4816b1d2",
+        "mmlu_business_ethics": "a01e09b2ced5387368cc28ded6022e9121e3271fb8bde874c9dcbd0732c7ba06",
+        "mmlu_clinical_knowledge": "7de845dd55eb1e27b431c610130ecd9d671b851b125049c6cd27bf759b98cee3",
+        "mmlu_college_biology": "ee4b9aaddade71969d5733d43876aeb36ec031d983b950829687158fceadc0ca",
+        "mmlu_college_chemistry": "a9b2e4ac977655e3f242c2ae7c38650cd4c86ad7e77011117d473d086fc1333c",
+        "mmlu_college_computer_science": "176debc2ee3c172c95268b46d17909330d71baff9b994daf614be7059bb23ab2",
+        "mmlu_college_mathematics": "390f4131ed5be3e45c3ef2a4c9e0557f8db6c849756654025a834ffaf077f5bb",
+        "mmlu_college_medicine": "66382dd1b3e16527fc567d8f9603d298d6fb28f969b63ecb7672176dac749fdd",
+        "mmlu_college_physics": "d652bfe9d39c62d2f5a42ea6790350a6519090928aceb45ba3ddfe400018b235",
+        "mmlu_computer_security": "17a3f4e172337ab6ddbb09e8dc3535dd15b1af44f4e8c3781afa2255b15277ad",
+        "mmlu_conceptual_physics": "b03739c7c25b2b6b738022bb4df28882981487238f9060c1da87e46bb765e730",
+        "mmlu_econometrics": "41d7a78619fefd23188bddda4bf6a03851c4d96341096cfb7d765bdf27b7ad46",
+        "mmlu_electrical_engineering": "e8da52c8695c7344e5d5dac1606e1f6e0a74de1468f1f235054251866e28dd49",
+        "mmlu_elementary_mathematics": "7227269b891b1b898199635fbf186570fff4898d0d50addaad9d92da168e279d",
+        "mmlu_formal_logic": "9c55ff81b907300622c0920927509b3e8ab137cd562f149a6462aa12609687f2",
+        "mmlu_global_facts": "12dbdcc5902f917b34ad7a99b12a4a0cbde83631844f7c2693ab2d6908521c8b",
+        "mmlu_high_school_biology": "50426af72e4979280076c4af017f90210c3e0eb11c1cdca50874cc224cddf683",
+        "mmlu_high_school_chemistry": "2c8de376bc616347cc28c3159b1712d427fde7ed4dcc7737532583a8e4ba564a",
+        "mmlu_high_school_computer_science": "ceeb225a925b82c09bc2d3cf8915cd8e4a94d9f6b7436912bebdda671e5c1a60",
+        "mmlu_high_school_european_history": "63b2d0b5e073cfd9367541f3e7a6602d2b7ff79a8519d19fe3b152013d97771f",
+        "mmlu_high_school_geography": "a8e1a55b0d69c29dc9bb4d6d7b9294ea670db08040ae4546b2a3d189a5e1f9ea",
+        "mmlu_high_school_government_and_politics": "12d3dba5ea63a601c02ee683ba336753357df27835ab2ebb1ac91b61a2761130",
+        "mmlu_high_school_macroeconomics": "df49f26998df4157b0a36c6f688a696f79aaed7252cc3c2b82f040e11ae4c3ad",
+        "mmlu_high_school_mathematics": "ac8b2e38fe758d8de70602669a076609d2e8709d6185e9afa2944d685f08c40a",
+        "mmlu_high_school_microeconomics": "927fee7a1d2abf81c0617b75c6db978418a01d29fe1dc3a18c8869d9d3c48d9a",
+        "mmlu_high_school_physics": "8d94e1b7f2cbda2386241584d4a97aad7ed0db7696d04099bc27d49646620c0f",
+        "mmlu_high_school_psychology": "401827b9caf76535c2368f13f0144e24cd3a43ccfd387993e7240a2cf596a116",
+        "mmlu_high_school_statistics": "1c3280ea0e165ca7961ed675842c90469a3bcb9d79d83b6ea4152afcefd6fd8e",
+        "mmlu_high_school_us_history": "bdf5647fc223ec0ebaeeda79110f92bbc8d8fc22611fd96261205045e0d088ac",
+        "mmlu_high_school_world_history": "43340e3dc4ea4c03de49bb72e286b5764c8a8e44d7ab4b4351812851e9798435",
+        "mmlu_human_aging": "f5ee927bca9492918033bb44485bb683834914710c30435c1c0a676177534bab",
+        "mmlu_human_sexuality": "b8615899775ad27090aabdb4b711ccc38ecbd8b75425943db35e8fda28b4257c",
+        "mmlu_international_law": "26a50033c5dd3cfb18c728412f9d29a49bb86a99aa0855e9ee523c0f5e859bef",
+        "mmlu_jurisprudence": "839433775e9c54b37c955805f6a61dc18db3ac2d2134093a73390c865b9d0a33",
+        "mmlu_logical_fallacies": "b997b13d992b725148ec587a667126a31ea77d3fd09c6b2b1b41407ebe1f5018",
+        "mmlu_machine_learning": "424154c01ab215b7b54a9c0192596fb73f1bd0c1a407cd843f189ee5eacc2c3d",
+        "mmlu_management": "c3582d6297b86d505f52bf11f229668d72096cbefcb74ebc467795bb0d2162b5",
+        "mmlu_marketing": "ca66bf9cc045ebd7a7b57f43e099c6cd1de46b1262487043e63b86fd9de007d5",
+        "mmlu_medical_genetics": "6938d442476d8b2cdda0612b2e8aee26c3dcfd0ae8504bd00ee1789123a2de8f",
+        "mmlu_miscellaneous": "d39660b7aebf78df56bbc170ce92425bd79cf79d37f93514ccb5cb1df732b430",
+        "mmlu_moral_disputes": "2c16d64f11f33a4e544e9afba8686a4a227579c05c032bb2ef7a22285f2d608c",
+        "mmlu_moral_scenarios": "d0c46e947a825d849e21c2111890db57fc6dd82525c46e6b49969784b1b758fb",
+        "mmlu_nutrition": "8a39b5f310f5199323882e236b92fd030d22a07c7e20c92afb33a79fe65217e8",
+        "mmlu_philosophy": "1394cf50fc8ddca3d5352d837bbda7f196132bc15e34c21c67330cba456ff534",
+        "mmlu_prehistory": "003a61cfeb4ac1e85de95c5498ad00c72ce63cff4bbc4234202c503ef5dd3ec5",
+        "mmlu_professional_accounting": "2a02b104d8936160ab6749d5876854ef193c392cd0c9d60bd61ddaf99e73998a",
+        "mmlu_professional_law": "dd58187c5b39ad2fc6829259cd730cdde4494a6d868f747364b263df7965e3b3",
+        "mmlu_professional_medicine": "e99e57fec2e347ddcd01b140b689fa85fdfec8a3a24a4b549d91a61482088d2d",
+        "mmlu_professional_psychology": "1392348a64c08433abbb62e38841c1a57e4fb85290f322a42f413c8489705a5d",
+        "mmlu_public_relations": "b3613c198e13f33dc34e2ba14cb3c3cb04b73884910859fd55bdac11aa3456d1",
+        "mmlu_security_studies": "44a6f084f6eeac8333962fe8334cc3a43e9bb236ed02a9ca784c63ee6cbb201c",
+        "mmlu_sociology": "7dd9c18dc5e69546154ced75e99ae5e4e17f3aeed2862896de66a680b9a9b67c",
+        "mmlu_us_foreign_policy": "9ce60de2f673dda2bec0e46b2506a96d391cfaa9942758e3a5e52210c10b3e87",
+        "mmlu_virology": "16cddc01851074d68e4a0554d405ebdf9c8391c1db3332dcbfd8e8df6a2cb176",
+        "mmlu_world_religions": "de5b54c4c45fdbd97b990bb4b013cccc44749f6e1002370d4871c24b4ae5b152",
+        "cmmlu_agronomy": "bdc7b3f87529081f01a9fc58c77f9020669292ea10a96076d517a29e1cd6b121",
+        "cmmlu_anatomy": "9c45111718ac833b7470f9612ac94ef8694fb6c2240c853401bfab9850b4f428",
+        "cmmlu_ancient_chinese": "85d244139daf007ddc5d95d19232c1676bcc6f5d62e17836c8da7bf99ec04a16",
+        "cmmlu_arts": "9f9f8a12cb513af7d0317b7d1a7281fdbd1177acab1273f2b7cebd2a3c9b04ee",
+        "cmmlu_astronomy": "39a4e9aa7d05c6f0c137cd2655b826565ed8a19a57484b7233aa4fe73d6964fa",
+        "cmmlu_business_ethics": "97a729582d69f36a33426da3e958150ab9c961aff2ef75c35c6d748ed23e694b",
+        "cmmlu_chinese_civil_service_exam": "0f7e53ac6aede3b98bea1d41cfda7c6cc007f9d974aa43b2a6081d17a3cc053a",
+        "cmmlu_chinese_driving_rule": "f38798533d317a545d48d40274d0a46f2d5d8ef9f177e15f14bf121fbf203165",
+        "cmmlu_chinese_food_culture": "648e8c6afc2a69d26bd1a32a753388f5ab9f1a1e73f9d634416b264094128df1",
+        "cmmlu_chinese_foreign_policy": "917d75683d2a06779332e3e8ddad7174d0e0d5abfe92237c97bce74e46dabcd9",
+        "cmmlu_chinese_history": "d2cfc7e5d9da880d6b1c090169f1bd3112d8eb8ea53cc53b1e30b8f63abd7db3",
+        "cmmlu_chinese_literature": "187410e43973d07a2496fba2bac927384839a025207212ffe13b35f19a520850",
+        "cmmlu_chinese_teacher_qualification": "c116d042c98f7139645e248944237e6aac7695ce5ad2d3acb2749d71eb4c059a",
+        "cmmlu_clinical_knowledge": "c22bae9300349696189ea9ac60600fcff1a4ca4a4b07ce09e27248d1d1c8329a",
+        "cmmlu_college_actuarial_science": "9ed49f46662ea14123bc9b5c38ab8928bdd459bcd4bda2b12ce446fbccb6458f",
+        "cmmlu_college_education": "789b8d6426b372b907277a2a5375cf4a2c0a5d556ee986a5ec476e6eea82b600",
+        "cmmlu_college_engineering_hydrology": "894ac9f9af697ef2e28f44a488eae22fe26e14778dc5e13502a8cbf5717eb640",
+        "cmmlu_college_law": "b1989f72ba08bc46490ec7ef9f29427b6cb6a114feeef7e0d0da8a94b6d72432",
+        "cmmlu_college_mathematics": "b0bd6709c3e4ad1312edd625cc3554940062417053a84c0dca1c2a51e60ac9af",
+        "cmmlu_college_medical_statistics": "eec265007286d20f0fa35715c55cb468ef46581693e4d0f3b2c7dfec3c7c032c",
+        "cmmlu_college_medicine": "7e1d71eb0d3bfed5d8ef5d594c1478c6906f9b3a9265fbe8d2d32140b93a42a6",
+        "cmmlu_computer_science": "b59a08069ed80b6e5b50b7d5103aabcf8ba1a13dbe2e9c473f26658922e172da",
+        "cmmlu_computer_security": "89efd4302e0c81d1511b9a41cae799188158f54395e930e10b11808824493145",
+        "cmmlu_conceptual_physics": "86a6bb84453e1e8f3156b9381a57544318f39182a23677f50af2a9d4c6bd5fc0",
+        "cmmlu_construction_project_management": "4d215b5a6807e7930c2a28b627e29a71bc7eb07865510734df3e35fc38ac0af8",
+        "cmmlu_economics": "64fbf80eabd3a054153cfc98ecfc72a43d9b795c8d68e4e51a7bd1dbbbc7fdc4",
+        "cmmlu_education": "2c4e0e44001679c627f3ecabd0ce23134b555168e1aab11ee5dcf049d8cb7ed2",
+        "cmmlu_electrical_engineering": "7b32ce39bfeda77855358dfafdafd00bf531bab3465b59d6b53554769e1fd43e",
+        "cmmlu_elementary_chinese": "89f953c750fdab254395ac98d941eb9d695e67374fa650c7e80b8fdde9fcc70b",
+        "cmmlu_elementary_commonsense": "9a766a30e5c31d5e88753ce28d902b9c2bc952a6cfa7f8cb76fb4cb8ee341903",
+        "cmmlu_elementary_information_and_technology": "56cdb3c81bfa6516273e46e0a569c0fc330d26956cc4102066030942d63c8ace",
+        "cmmlu_elementary_mathematics": "c2b61ab3a744c265eb837b43f1902345a8d6c8402731967388cde4a4b3fd49c7",
+        "cmmlu_ethnology": "6f99cd14c1c6de5467c303bdbed32b1cea5910c056930bd107d879e1c72136f3",
+        "cmmlu_food_science": "5d63c1522c07ab99465ad59773384f6781535fa6277d8916bf3049ad5d3f1560",
+        "cmmlu_genetics": "a9b87edcf79d688fea02c990127292723dc47c736d306266f6795650eb99832c",
+        "cmmlu_global_facts": "5716f616480f33c1bf5c87e393067d630029384b63d35c3382adde364bb4de47",
+        "cmmlu_high_school_biology": "50f0c6ef988a303824c8358477d5db7f87ba4f1fe06f0941ae45c2059a93401c",
+        "cmmlu_high_school_chemistry": "bc51277ef56b1b0559be4a166e9715a3616e5a67e2d81577357c7d49333b4433",
+        "cmmlu_high_school_geography": "a3c29f317f13fe7ad019b4bad8529182de44614eebb59ade5ef1596909f10185",
+        "cmmlu_high_school_mathematics": "9abe196b762be3bcb6aedd4128af38fb1ae09c088c36b63267a7fa6c18bf2990",
+        "cmmlu_high_school_physics": "4245d8d87cfd2c45a409eed7ce94961ed4477a1e24a046d1066927dd8d255e2f",
+        "cmmlu_high_school_politics": "20ed929cd70b9baaef70c27182b7ee6e057aaaa3da27b9d0f8a624caa9ffbe30",
+        "cmmlu_human_sexuality": "79d192ca225287e5fd4a0296b984359568c1fedc7d340990bb4ccc072476f2cb",
+        "cmmlu_international_law": "24321d50c1c823dab9301526a3ceca321e23d59f422ad663f97ba4c74e100211",
+        "cmmlu_journalism": "8c4fde2601249f9687c6ec387c57c948deed7552fcd2fcfc6a1dacb557e818f8",
+        "cmmlu_jurisprudence": "d9ddf1a0c277f4ec93776a81d638d184f8cc56645563d52c5cb36336548ff3db",
+        "cmmlu_legal_and_moral_basis": "0b23f90854f2ddc9241322a1bb80ec5ca800ae3273ea080d95fc9133a953b5e0",
+        "cmmlu_logical": "3e1ffe25a1dc03878daf9a10f70608c429e37a2061dbb791c9430a36373f1e66",
+        "cmmlu_machine_learning": "02af57365b541f54e0a2f7ab68ecdd5f4c0693cdbc08716094971e47b9146c5e",
+        "cmmlu_management": "8602163afd16f752826bde7bc043220a2f154b73d5b9ac24ecc881bd4b1e404d",
+        "cmmlu_marketing": "1034e6ed62b859bb2287a1293ffd7437cfa0eeb5125fb4cab2568c1ee0138ca3",
+        "cmmlu_marxist_theory": "a7bf57dcd69d3d23c6c5f3650a8dced44a34055211df0fdae48a0064b5bf936f",
+        "cmmlu_modern_chinese": "ad98c4167e36e7df4efafeb23ae1b1c71fc72c3bcca6bc4656deeb65305eeb92",
+        "cmmlu_nutrition": "5f0167d80deedc8592b2628463e9a76b00d1a410a6dad8d539a788b31559dc24",
+        "cmmlu_philosophy": "c5e7204987b96b1e8bed74b2bd3e41e8bf06352f6425182be3f7021dc664a5bd",
+        "cmmlu_professional_accounting": "602eaf45ebb89ade8a2c3cd7bf253f906f8401af42d19826abed4b9e0ac63980",
+        "cmmlu_professional_law": "e20e13285e8525f74a190b8ef15d225f71a3313c5f9b3073d7673152e5c850a6",
+        "cmmlu_professional_medicine": "75f4be02b4e6849be1ca2b27e4b5753afdfd98091a7d37aa9fa5ea55282bbd7e",
+        "cmmlu_professional_psychology": "088d19d416eeb4e52345d2e393d5f8c2f5dcb711c011af0f4ba5d57f373ef132",
+        "cmmlu_public_relations": "13974cada00506f58287b2ece86807afe5a9e84d4cc5b0d5ab69cefd292bd754",
+        "cmmlu_security_study": "abd0aa436a8f3cb20dd72821ef63a635a292c383978268d71946b3c0e25f64c3",
+        "cmmlu_sociology": "3e93b5a295ab43054fe22a148c0c0dad9d863c5aa040abc2452cb8d6b7ad10d7",
+        "cmmlu_sports_science": "ea26973f99c2c0d545d23e0e83edde29756d8435ab589bf36f33ad151035886a",
+        "cmmlu_traditional_chinese_medicine": "f23e15ad305fd7778075e2a661fe041498eac3ce9011a9421ce0158aaa8e4160",
+        "cmmlu_virology": "5b3664c9d82b63d836cd60d3de429e836475bf88007263da3f92eb227b9e8303",
+        "cmmlu_world_history": "87cbd486584ee7665eeffb3fa0f5d9eb38cdaaeb407eab3783295fe7e35ab0f5",
+        "cmmlu_world_religions": "bbe1c9c3d9720e3e21f861898d62490e47187d574828986cc59d579aa799baa3",
+        "gsm8k": "d1037d0e48c1371ef49084e2f74c926b8ccd69d984c5f6a2a09503d58a2007fc",
+        "hellaswag": "8b646e42012fe3c59bd926050aca7a3eafc69619690270c557b32a6e61614292",
+        "piqa": "855ba169c5224ee61d668fb1a2204623ebd99a585b0545ffd58cdaab0cb1320c",
+        "winogrande": "a72358b685211a1eece9fc887b66c24a0ebedff28467c8b9664703a2877208e7",
+        "boolq": "67e65c9d5cb50319ca72fa36f7e71fb6f475282e62beaf684a856f873e073369",
+        "arc_easy": "54cf5d436df2a2ffc506d41c9143f8012d6a26f9c608ce36a4597dbd84fd6b76",
+        "arc_challenge": "cfaf4680cae314e0bfa4c8f7f1cbb7ffdc3fbac1944341d5944f3103906a292e"
+      },
+      "batch_sha256": {
+        "mmlu": "992743112e1f0efe8a2595eada7013c0f4029e6003e7bbac6b1494dc389fa575",
+        "cmmlu": "f1fb3a9ab2dccdfd164870f0b7aa9e8f42c4e525a574f79fc58bed925f4f3b57",
+        "gsm8k": "bdd8d2ca6996bbee2e18d40d04f56b773607dd4f6a39c8f9d3f262638701b71c",
+        "hellaswag": "3b01f783f77166f8f4bc98c57818b53a1ad56580a6a695a82aa84d1155828c68",
+        "piqa": "05c4e0758927d73fbb72993ad04a77929e9a5d121e077d6d9e1175aee85ae59d",
+        "winogrande": "717a36f5c1db7a969c38b9012c83b81883561e954ac022efeb6399c7d4f0b4a8",
+        "boolq": "4e1863c017b5e1166247f153cc3e4657e72edf540a2f08c6ab23cf2f9bfa7520",
+        "arc_easy": "652bfc0b7a9c0d0613f7e59b5e2bf899347c5b33bdf6ecd1f75bb1eec0e96636",
+        "arc_challenge": "f536d2317f4c8ed2858a9a2f0e52148cb27880be7362761b67fa2133d1d2e491"
+      }
+    },
+    "wl": {
+      "record": "nine-full-wl-20261112T093451.504663Z",
+      "macro": 0.8136599700490882,
+      "metrics": {
+        "mmlu": 0.7954707306651476,
+        "cmmlu": 0.8310309100328094,
+        "gsm8k": 0.8658074298711145,
+        "hellaswag": 0.8431587333200558,
+        "piqa": 0.838411316648531,
+        "winogrande": 0.7853196527229677,
+        "boolq": 0.8923547400611621,
+        "arc_easy": 0.8459595959595959,
+        "arc_challenge": 0.6254266211604096
+      },
+      "macro_delta_pp": -0.1361274128622192,
+      "macro_delta_ci95_pp": [
+        -0.3839075336345775,
+        0.11165270791013912
+      ],
+      "scoring_seconds": 22659.53513249359,
+      "correct": 38601,
+      "decision_sha256": {
+        "mmlu_abstract_algebra": "aa9bc516c067a4b967fb28f9a82a5b0aef85c9698b9bd319aeb62e7957e2430c",
+        "mmlu_anatomy": "7556ff29b6bd8b6eaa872b35762ba7303d4c6d48f80ada9d5d3d86dabb0e0269",
+        "mmlu_astronomy": "3fd0175d0acba0ca60888c2af9fb3cbf49146ddb755e45f6ac941c0b9d8c36ce",
+        "mmlu_business_ethics": "880214e53c50f0443ce257d2bac4f5e379a5017feaf3f2cdc7f83b0384cf18da",
+        "mmlu_clinical_knowledge": "cd64bf15b6fe1d44688c975b9cfa2ce6bcab6898c208cd87e516304d36bbb6fe",
+        "mmlu_college_biology": "ee4b9aaddade71969d5733d43876aeb36ec031d983b950829687158fceadc0ca",
+        "mmlu_college_chemistry": "5b587854b308c94767a63fb817c8fe60498f5e95ad2f04954761fc607cdb014b",
+        "mmlu_college_computer_science": "1014721a79d2728ceca596bfae64a7784a90566f8d1d7a0dd51901cf3a39e861",
+        "mmlu_college_mathematics": "4cc545dc98c0024146f4718a6d998194d699dfbcf496b1484bf586c2ada511cc",
+        "mmlu_college_medicine": "40ad46935c8f792721788974305028e874ac83d2a489db17deee26bc889c6906",
+        "mmlu_college_physics": "a1777129371704e73ecbf1c9e4e209eda0b95e7d65649ddde6c8ee8df944057d",
+        "mmlu_computer_security": "70c5feddd820a02dcd279ab35057c771da513044b361c437fd96120976bc980d",
+        "mmlu_conceptual_physics": "84f5cc236b367341a113ee7b6be3e91b9596e04d5af17048c3d696dd795678c4",
+        "mmlu_econometrics": "b286a27bc33cea75fbcdbd588bb5d509c42f964435930e0b23641380a417b8db",
+        "mmlu_electrical_engineering": "2e72ae8833f332a9921db6e162baf1d11e09c054c4cb11be829ddcf13668f68d",
+        "mmlu_elementary_mathematics": "7e61e2a908f97d4c8bbb8e43ce98cb3d7ae2bceb650b83b4bf192f413a3cc1fc",
+        "mmlu_formal_logic": "62a635d54cd2a3e49aab30a716bf4f75032aa3be3dbf8c040827176902313bef",
+        "mmlu_global_facts": "13ec15971d054bea737280017bb93b6ba7344fa5097344b75a3ecced472a7ea9",
+        "mmlu_high_school_biology": "d8f117594409be5860ce6c64731a147216a8562275abced08659a20d07b414bf",
+        "mmlu_high_school_chemistry": "f2625ae60f50df53ea9cd63b2c27e735e41efc6acf9b4244cc4c4e301ebba0d3",
+        "mmlu_high_school_computer_science": "e16bdf3d72374cf0c8289149e317f75aa282c27146dc0379f908acbafbcb0ceb",
+        "mmlu_high_school_european_history": "63b2d0b5e073cfd9367541f3e7a6602d2b7ff79a8519d19fe3b152013d97771f",
+        "mmlu_high_school_geography": "5ae1c77dbf02ce1e3fe87482f71d4e85fb2e37839c416d2ae1b71dfd476c13b0",
+        "mmlu_high_school_government_and_politics": "de4e6f57afa844ddd5e8d4f1f572ef44b48e2dc253b819120734b0850b432dce",
+        "mmlu_high_school_macroeconomics": "69f7c7bb2268bd534faded5d8e5ff1e30cf0e6f2ef01f215009251eb23e6769b",
+        "mmlu_high_school_mathematics": "0a194c8d4f0afdf4de4c53d30b465ed29bfcfd696b101524ee1cf0a93793a156",
+        "mmlu_high_school_microeconomics": "284a7023c77d1119543809f10808f5444d176cd74ef71c95efe1ef324e26b527",
+        "mmlu_high_school_physics": "b0c807948cd82cc0c30ba60c803813fd2003f663b7f9be025a5f49f6efbe1991",
+        "mmlu_high_school_psychology": "f33d6b47bec8632209df2b00a0c5204f57c1a29f6b8e27a0f495d7b2562e1179",
+        "mmlu_high_school_statistics": "2ecacbce172703bf6b7f69860af3d7defb8cc5010309dfb52f046a2ab2570511",
+        "mmlu_high_school_us_history": "818fb8720c191d7e7fcec4545333f445ae2b91c5783a42a431540a8caddcbfb7",
+        "mmlu_high_school_world_history": "f57d81b75420fe6a61268d67da475432738077032f35a17e38a3feb8a0b45b76",
+        "mmlu_human_aging": "a1037d9468eecf114d271bed4faea4a75743f47e516b2ae18a18af387d7f1ca1",
+        "mmlu_human_sexuality": "c635e093c86247c373c8021a85c1c65a9dde74ebeda178377d6715a3b8fde2d8",
+        "mmlu_international_law": "3487d99bdf89c86d53150bb7f16c865196894ff37446bab8b07265c635ce720f",
+        "mmlu_jurisprudence": "0367023d5002b05b77baf1d1253adfb7cbb254c922cd2d647e02637182834f68",
+        "mmlu_logical_fallacies": "b997b13d992b725148ec587a667126a31ea77d3fd09c6b2b1b41407ebe1f5018",
+        "mmlu_machine_learning": "c44fb1dbee881f39a56d42eacf5ab50f11e44b0da5039b9d0bf6eb60411ee4c6",
+        "mmlu_management": "f65857f69b68b35822f4bed37403c698bcdba7b0102cf90f191837e9804d117b",
+        "mmlu_marketing": "28693cf1e75cee16cef8b0c4b95b43b8a4c04f51fcf38dbea023eca0deaf26fe",
+        "mmlu_medical_genetics": "267605897457d3feec354f26bdf1b596b4a3db71b49e6c3675b33db7c443d16e",
+        "mmlu_miscellaneous": "515c7bb906e44b5458b7d8bf2b21fce50ef757b9d8e31f73111e858cfcd66281",
+        "mmlu_moral_disputes": "ab88a194cb5222dd56cbae1efc3b98ec16cc0f13d2fc7560362bbbdb5e3826de",
+        "mmlu_moral_scenarios": "1890c80b8ceac8cd40bec945a0d4da1f4a4e951536e5078fb19dce3be4d1d7db",
+        "mmlu_nutrition": "04e54ee6bcfda321150dd0e8576dcf9615da225559a7bd7cd9bb52539d5ad753",
+        "mmlu_philosophy": "80bbf504f2c95c2b2ba170d60ec2191eea46c12fa3ec68f62d8930069e4feddf",
+        "mmlu_prehistory": "ebf6ecd4194050812acdd4b3731ef6240ce76cfc282d98e3d8c570db4d31ad8c",
+        "mmlu_professional_accounting": "cfa04668eaf28c877e4c0aa87aa6a8a804866e9ae12b61fba49e6e6924b50617",
+        "mmlu_professional_law": "998a2ff5647730f0013dfb9c33bb98bc1d5fcafadf6c59c19480f775ce964865",
+        "mmlu_professional_medicine": "7f1a9270068c02de6f339ec67676c910a9010276e265f6c92cd3cbe19fa8a0b3",
+        "mmlu_professional_psychology": "676a3a924f5efb73e719b0934ec96119dc7772a02cdd7c7d2ed00721088c4a3e",
+        "mmlu_public_relations": "eb237b74e7cf9f4da0461c83dfd26edd609368f87d8bf5bfe2bcab29508b74f1",
+        "mmlu_security_studies": "efc05d5910f5c4014a9b6407a885abf19ebcf9ce809e339b592f31eb53a2d033",
+        "mmlu_sociology": "580e0b16eaaa212c57b1e101e92d9dd5ab2ba59f1b6a068c1bd65a129dc8e88e",
+        "mmlu_us_foreign_policy": "9ce60de2f673dda2bec0e46b2506a96d391cfaa9942758e3a5e52210c10b3e87",
+        "mmlu_virology": "ba1259de13cb5bc39c85e830c767da4a52021584490af9bf49d5e065a2d00efb",
+        "mmlu_world_religions": "159dabaa3bd1112d4ab21262eb554d9802b9f91719c6c2cf8760271def968b60",
+        "cmmlu_agronomy": "2caea7591e8c0c523f42f49b267ecf1c2036e5543ce7734ac173f8822816a174",
+        "cmmlu_anatomy": "c85b18f75ea88ab7d4635005654d8b7ae31c283033913552f70ca7d4a985b850",
+        "cmmlu_ancient_chinese": "1957f0270b905ddedd54063384b566719ea4794678549e19f8c2ad0757421bfb",
+        "cmmlu_arts": "4a224e8a3264206de3819cfeec1ffd00fbf2976cb88889494199b08c25e3c7e4",
+        "cmmlu_astronomy": "5117196f3b5209e1aadfa249829f50575a3c0a6d11964bf9094c93a0e57585f8",
+        "cmmlu_business_ethics": "8ebea555ef3d4c2386deda747c78309c5d1a0bc1f6ec2caf6c7f60f4d9f7d5ec",
+        "cmmlu_chinese_civil_service_exam": "9dc389b80cdce643c6a6e3a40b1572ea1e752c11a97dfcde18be8f1a044f4a68",
+        "cmmlu_chinese_driving_rule": "b1e05bfa8613c789e04845d145f5d0b455662ce75d0b30ddfc6b505b6f85fe99",
+        "cmmlu_chinese_food_culture": "1f5a0893fc0ce27b9c36ead6790de47c4b9796056cc4199172d4a7168f4c1d08",
+        "cmmlu_chinese_foreign_policy": "a4bc2b62882f31170d947d68c08676a4d956f19b54d304ab7c58ff507a81a012",
+        "cmmlu_chinese_history": "83ee567ded578607a69beb7dddbb262365e3c7cd160b785ecad920bfb20f606c",
+        "cmmlu_chinese_literature": "8289daa7a4edc1e8e2876d6a4fdaf4661ea8b91a9ee82a2b15b93d01aa9a2e37",
+        "cmmlu_chinese_teacher_qualification": "799dfe053939d44966b6afa7254c4f068b907c22e8545ae98e68254a3d863f32",
+        "cmmlu_clinical_knowledge": "cdfe7adf904371a67f52ffcc54a83d59a01f35185f1ef8a5b4f109c5f571bb24",
+        "cmmlu_college_actuarial_science": "a14f592fb0b79c96a007114979b28e0a03e27110837a64ac130282f558b5b7d6",
+        "cmmlu_college_education": "2f22c28ed173456d8b611a5d8933ce75ab1c71697c3b3297eac62acbdb142e18",
+        "cmmlu_college_engineering_hydrology": "4a88a3fe2e593df4796127c36bcd2d4bb65825a1a30f461a70d9c896fbdbf551",
+        "cmmlu_college_law": "ad4537e397e97e7f53066661b56fefa8ebeab421e214e87e05a6565035cf7614",
+        "cmmlu_college_mathematics": "a4f6d6900eb38febef85412a491ee552ce2fbd2c995bcab9e8a6b5fecc52f539",
+        "cmmlu_college_medical_statistics": "c4fa8bd56dce33ffa47e5194c6ee518a06b6b0c35abc7a6557c4cf1556a1aad6",
+        "cmmlu_college_medicine": "e0e7bee39ace90de95b4d644872691853f646042f045292303225526fa6667e4",
+        "cmmlu_computer_science": "9fdae1832476b8655a7edcba5173cb554ce7e226960c6aba3e4f0c81485be5e9",
+        "cmmlu_computer_security": "d17d2ffd3d0d2eb55824f6990260edf89f224187cc02b64bdff2f05ded1a48f9",
+        "cmmlu_conceptual_physics": "f6cd4ce020e391920050801818508f2df030cec5ad72a2602c2b23f2c5b05a3d",
+        "cmmlu_construction_project_management": "87abce78c525df723e09d6a6e39ee5a1249edfb016d7a1a48a082f1c2bf77c6b",
+        "cmmlu_economics": "dcbcf0f096907550c227a9436d91d04e1bd0d647e0282dedac15f03159d2d4fc",
+        "cmmlu_education": "2c29916788421658e13b7f12f1b24f4773e1b74190ff9787e40c4707bef80201",
+        "cmmlu_electrical_engineering": "7b32ce39bfeda77855358dfafdafd00bf531bab3465b59d6b53554769e1fd43e",
+        "cmmlu_elementary_chinese": "a86de6594304cbf393f780655e477fd2584da357019b26e0384acb7aa28020ae",
+        "cmmlu_elementary_commonsense": "a1d60412ba185798dfbdc267e8573b685c4393b6158ea8a8611656127d5ecdfd",
+        "cmmlu_elementary_information_and_technology": "b6db22a6f607e13c0dd7fa8551abaa9e2447acccbf0f728ce47141274d3d4b64",
+        "cmmlu_elementary_mathematics": "f881a853153e2ace0cd276b34eed1aece297dc6632d5f76c73d9a311dc762a77",
+        "cmmlu_ethnology": "8fbf917aa061d799977f8da59d988882478c736965fba7e552581992a9e31026",
+        "cmmlu_food_science": "5f61bcbda823a789ab6271e03c961cd0c3146ec6ff4016aa15651e48b45e5d4a",
+        "cmmlu_genetics": "2d12068bc2d62c2bfc198bd6d5e828d3ebe8f6b2af5dbc396374a952f86cce80",
+        "cmmlu_global_facts": "e5c6dc3137e8fca0c9f7bc55ca703958c7fe3db52be74cf11cd56a0c5d3ad577",
+        "cmmlu_high_school_biology": "55ab9dad7b4033c0961bb992cc8fb687fde5d62c7f05a85a6ff4408103d9007d",
+        "cmmlu_high_school_chemistry": "b77080854f9ccfaf0b65ba48536a78612e34776758d1ae6cd45a164c30fb916c",
+        "cmmlu_high_school_geography": "796cc669d165fbba88858947ef6055b8a18ad36b79cd4479e161ef0fdcefc8cc",
+        "cmmlu_high_school_mathematics": "477228ae54272c8a5ca534cc0ee0ba690ec0894d6af0932c1ee266ae10d90393",
+        "cmmlu_high_school_physics": "b4cf81801a1877f78c8606325d97cece8b64043486acd0d5ed5e929eb2144ce6",
+        "cmmlu_high_school_politics": "117dda4637ecb9fddd6a2643020402d179fac12ace994d38b7d824063fad3037",
+        "cmmlu_human_sexuality": "79d192ca225287e5fd4a0296b984359568c1fedc7d340990bb4ccc072476f2cb",
+        "cmmlu_international_law": "d0dd83c91b727477f330bfa730dc0c97e5eccac07f4007e4559f1b8a01d1ea69",
+        "cmmlu_journalism": "ae116d2301e3694f4eccecdb5fcdbf109f4ec21af2fdd8ae676488182a2207f2",
+        "cmmlu_jurisprudence": "f6c538aee07deb646726a6a380106537eb373e3d092d489f0c8f83c5b860ab86",
+        "cmmlu_legal_and_moral_basis": "bf5a0dbdd433de01e8ee8fff134a4b1693cdc923306193496b9ce183067e9cf2",
+        "cmmlu_logical": "acd6df1824ec40e2719448118f19a1ebcbbd7e34fa553931372f54588d849136",
+        "cmmlu_machine_learning": "b6d6c5ca84b1c13fdaf04d3c1e6deb5f67d4cff3dda8b2e5f38ba5efdc993b8e",
+        "cmmlu_management": "0e7652ae45389f385fcbe95da9d47dca6a019c11d9a93467e9719803a3c48141",
+        "cmmlu_marketing": "ec73a2854feca6eaf61f48598e0103e12c28d491ec0d29ca0b9aaf3d8fabb79a",
+        "cmmlu_marxist_theory": "92faf21081b693e0ee985582543a2388001b1572e1b7b40b49d0effcceca67ec",
+        "cmmlu_modern_chinese": "9d00b22e37bf2d89864e9bf4f3b6557ae2b1ffd0cf55dd283eb9200ee72daf85",
+        "cmmlu_nutrition": "ed21859f528d2f87c21625a88e65f55ea0244300e95a5524bdb28bc78bf41ba5",
+        "cmmlu_philosophy": "c5e7204987b96b1e8bed74b2bd3e41e8bf06352f6425182be3f7021dc664a5bd",
+        "cmmlu_professional_accounting": "ee430cd0780257edd55ad16179eddf2c1b5361e8075219801d3838613b5bd764",
+        "cmmlu_professional_law": "54ad10c35019cbbda3e2dec2fb3dd07735bfd5db42a69d343eab7507ac8e5346",
+        "cmmlu_professional_medicine": "f39ddc9c6d85e556269b47e6f7898d688bb05210e33b01d07bbbe3381e464b3f",
+        "cmmlu_professional_psychology": "0074d078e5401e558a61bc0e4442753a1899d0745a35b54552485f7de9efc316",
+        "cmmlu_public_relations": "ba8cded4cfe2b8651f6a39f7be7c0a2f1fcd56b31212cb45afaad7f97da61970",
+        "cmmlu_security_study": "6b2e00c99dca5c091e6f0232d55cdac372a3e94dc390da262744571e366b35c4",
+        "cmmlu_sociology": "258543c68108c03138d0b02410e60a56bf30bcffb85bcde48edb84ba7394688d",
+        "cmmlu_sports_science": "73f8ae2d6e6ebf5e22a168d89251617f58f464de7ef4f8a751b6347967a19285",
+        "cmmlu_traditional_chinese_medicine": "fa4c123294d2124e38c60e9732bc4edb19f4a33e12a54b98f1796c2e134f9e05",
+        "cmmlu_virology": "68cef3cd0d679171432a9d5846268919a423f5862ee4663e4e7eb4a01b21d55f",
+        "cmmlu_world_history": "f13bdd91cab52a4d8e77c769f9ad1346d719d836e5a3569b5b84083d7abe8bfa",
+        "cmmlu_world_religions": "1090bee80dca8134153892393f6a819751bb39afdeb3d226b4b1bffb057710a6",
+        "gsm8k": "b0f5477701b08ccf8273fc936e53a143e7c0d5cad85e28788e796ea46b44fff5",
+        "hellaswag": "56ab0fe9da5ca5a2713b4ba2f9e11ffe229c82e147e668de308ec34371340123",
+        "piqa": "b6bfbcb0574a23838cd70669b8ed3baa56b44e231f9c4259283d6e9b5f2e2abd",
+        "winogrande": "5b61cfbf2bbcaccf4786b22259f6584c5b942ccb74993c215c28f8720e201b78",
+        "boolq": "7464d710d64e164026c4066a563c851c461c7f48536b85be7692a77f63b1718b",
+        "arc_easy": "b7b0c868844e165baaab1d3a6f519ed4951dfb4adc12892bb4ea3382a513529b",
+        "arc_challenge": "5491230b6c2cc4bbbe27ddee2c3d200bc174cb31a4024d88791a852829360908"
+      },
+      "batch_sha256": {
+        "mmlu": "992743112e1f0efe8a2595eada7013c0f4029e6003e7bbac6b1494dc389fa575",
+        "cmmlu": "f1fb3a9ab2dccdfd164870f0b7aa9e8f42c4e525a574f79fc58bed925f4f3b57",
+        "gsm8k": "bdd8d2ca6996bbee2e18d40d04f56b773607dd4f6a39c8f9d3f262638701b71c",
+        "hellaswag": "3b01f783f77166f8f4bc98c57818b53a1ad56580a6a695a82aa84d1155828c68",
+        "piqa": "05c4e0758927d73fbb72993ad04a77929e9a5d121e077d6d9e1175aee85ae59d",
+        "winogrande": "717a36f5c1db7a969c38b9012c83b81883561e954ac022efeb6399c7d4f0b4a8",
+        "boolq": "4e1863c017b5e1166247f153cc3e4657e72edf540a2f08c6ab23cf2f9bfa7520",
+        "arc_easy": "652bfc0b7a9c0d0613f7e59b5e2bf899347c5b33bdf6ecd1f75bb1eec0e96636",
+        "arc_challenge": "f536d2317f4c8ed2858a9a2f0e52148cb27880be7362761b67fa2133d1d2e491"
+      },
+      "weights_sha256": "392f53df6e23431e4ca1803c31a5ee437dc82cea140f98da5fd227ba34ed7267",
+      "kc": {
+        "0": {
+          "k": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          },
+          "v": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          }
+        },
+        "1": {
+          "k": {
+            "scaling": "std",
+            "alpha": 0.5,
+            "center": "zero"
+          },
+          "v": {
+            "scaling": "std",
+            "alpha": 0.5,
+            "center": "mean"
+          }
+        },
+        "2": {
+          "k": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          },
+          "v": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          }
+        },
+        "3": {
+          "k": {
+            "scaling": "std",
+            "alpha": 1.4142135623730951,
+            "center": "mean"
+          },
+          "v": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          }
+        },
+        "4": {
+          "k": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          },
+          "v": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          }
+        },
+        "5": {
+          "k": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          },
+          "v": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          }
+        },
+        "6": {
+          "k": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          },
+          "v": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          }
+        },
+        "7": {
+          "k": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          },
+          "v": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          }
+        },
+        "8": {
+          "k": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          },
+          "v": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          }
+        },
+        "9": {
+          "k": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          },
+          "v": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          }
+        },
+        "10": {
+          "k": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          },
+          "v": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          }
+        },
+        "11": {
+          "k": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          },
+          "v": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          }
+        },
+        "12": {
+          "k": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          },
+          "v": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          }
+        },
+        "13": {
+          "k": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          },
+          "v": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          }
+        },
+        "14": {
+          "k": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          },
+          "v": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          }
+        },
+        "15": {
+          "k": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          },
+          "v": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          }
+        },
+        "16": {
+          "k": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          },
+          "v": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          }
+        },
+        "17": {
+          "k": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          },
+          "v": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          }
+        },
+        "18": {
+          "k": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          },
+          "v": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          }
+        },
+        "19": {
+          "k": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          },
+          "v": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          }
+        },
+        "20": {
+          "k": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          },
+          "v": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          }
+        },
+        "21": {
+          "k": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          },
+          "v": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          }
+        },
+        "22": {
+          "k": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          },
+          "v": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          }
+        },
+        "23": {
+          "k": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          },
+          "v": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          }
+        },
+        "24": {
+          "k": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          },
+          "v": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          }
+        },
+        "25": {
+          "k": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          },
+          "v": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          }
+        },
+        "26": {
+          "k": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          },
+          "v": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          }
+        },
+        "27": {
+          "k": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          },
+          "v": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          }
+        },
+        "28": {
+          "k": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          },
+          "v": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          }
+        },
+        "29": {
+          "k": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          },
+          "v": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          }
+        },
+        "30": {
+          "k": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          },
+          "v": {
+            "scaling": "std",
+            "alpha": 1.4142135623730951,
+            "center": "mean"
+          }
+        },
+        "31": {
+          "k": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          },
+          "v": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          }
+        },
+        "32": {
+          "k": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          },
+          "v": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          }
+        },
+        "33": {
+          "k": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          },
+          "v": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          }
+        },
+        "34": {
+          "k": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          },
+          "v": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          }
+        },
+        "35": {
+          "k": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          },
+          "v": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          }
+        },
+        "36": {
+          "k": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          },
+          "v": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          }
+        },
+        "37": {
+          "k": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          },
+          "v": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          }
+        },
+        "38": {
+          "k": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          },
+          "v": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          }
+        },
+        "39": {
+          "k": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          },
+          "v": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          }
+        },
+        "40": {
+          "k": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          },
+          "v": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          }
+        },
+        "41": {
+          "k": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          },
+          "v": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          }
+        },
+        "42": {
+          "k": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          },
+          "v": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          }
+        },
+        "43": {
+          "k": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          },
+          "v": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          }
+        },
+        "44": {
+          "k": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          },
+          "v": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          }
+        },
+        "45": {
+          "k": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          },
+          "v": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          }
+        },
+        "46": {
+          "k": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          },
+          "v": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          }
+        },
+        "47": {
+          "k": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          },
+          "v": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          }
+        },
+        "48": {
+          "k": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          },
+          "v": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          }
+        },
+        "49": {
+          "k": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          },
+          "v": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          }
+        },
+        "50": {
+          "k": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          },
+          "v": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          }
+        },
+        "51": {
+          "k": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          },
+          "v": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          }
+        },
+        "52": {
+          "k": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          },
+          "v": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          }
+        },
+        "53": {
+          "k": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          },
+          "v": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          }
+        },
+        "54": {
+          "k": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          },
+          "v": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          }
+        },
+        "55": {
+          "k": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          },
+          "v": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          }
+        },
+        "56": {
+          "k": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          },
+          "v": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          }
+        },
+        "57": {
+          "k": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          },
+          "v": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          }
+        },
+        "58": {
+          "k": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          },
+          "v": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          }
+        },
+        "59": {
+          "k": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          },
+          "v": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          }
+        },
+        "60": {
+          "k": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          },
+          "v": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          }
+        }
+      }
+    },
+    "wy": {
+      "record": "nine-full-wy-20261112T093451.642895Z",
+      "macro": 0.810142592507195,
+      "metrics": {
+        "mmlu": 0.7915539096994729,
+        "cmmlu": 0.8300811604213436,
+        "gsm8k": 0.8582259287338894,
+        "hellaswag": 0.8433578968333001,
+        "piqa": 0.8367791077257889,
+        "winogrande": 0.7853196527229677,
+        "boolq": 0.891131498470948,
+        "arc_easy": 0.8396464646464646,
+        "arc_challenge": 0.6151877133105802
+      },
+      "macro_delta_pp": -0.4878651670515377,
+      "macro_delta_ci95_pp": [
+        -0.7392343846383718,
+        -0.23649594946470368
+      ],
+      "scoring_seconds": 21164.750850741984,
+      "correct": 38493,
+      "decision_sha256": {
+        "mmlu_abstract_algebra": "e08082b719bfd456e7dcfc6b6d2a3707ff58b7d0f84726e33fffa2ad078265c1",
+        "mmlu_anatomy": "2b47f3f157b9498eb0a73ac16c3c22c5d75d041c9cac8967f8c71fae30267c23",
+        "mmlu_astronomy": "6503fa1a513958f2cace87bf922312d7a41d745bd22cab8336872d8830dde85c",
+        "mmlu_business_ethics": "660de4b9c3e2d350e5bf71a3498c70a1a559daeebc56a41d00bbf4f5464ba018",
+        "mmlu_clinical_knowledge": "93a7c15c35218f582197fbd345773ebd5b82b110fe9370322bb8e4245252ad5f",
+        "mmlu_college_biology": "7cc772b76b48957eb32abd0efcee8663eb22c5ee8d2a994da26853016eb19699",
+        "mmlu_college_chemistry": "0eed17dbfb6340a05b17b9140b84850ee2ecd961fe5d834acd3071b7add08731",
+        "mmlu_college_computer_science": "b949c019256fe11ca4a88cf94be563328d717f107aa87421ae7c9d4bd935f52b",
+        "mmlu_college_mathematics": "ac211e4c7695e9e159c169787dfa1482b652a850e854fe6bc756aa1403c02e0d",
+        "mmlu_college_medicine": "6ea30c9a3d5634e036786656997e63f2795dcb8b1950028486fdb117a0f065e8",
+        "mmlu_college_physics": "8151c5ba9675a51ca1b2620b5ddb19580fa6eff381b0886f1c2ec0fb70ed7897",
+        "mmlu_computer_security": "755fa69850209588ae713919f9798486bd40ce966213fc088df941d0c968b74b",
+        "mmlu_conceptual_physics": "af48b601dc939cae056a260c584830ebb3ab8a08b7a0a60ebb67243c780ad9e8",
+        "mmlu_econometrics": "3f71eaba7cf33dbe8b46910ba3cf6107f814f453bb97747f7c88977bcf2ac12a",
+        "mmlu_electrical_engineering": "0e57dc68ba96b4353e76d029140f60ed3d7e5ab395cd5293a5020d6e3193a32a",
+        "mmlu_elementary_mathematics": "0967f590d86a9673059edc5ad7444971750e1c18fdc049379bc5a0ba799a76cc",
+        "mmlu_formal_logic": "fe44dbfe04035956332b62053e13e665aaf37504df6286fc676a2672c4fe9675",
+        "mmlu_global_facts": "4321cb50d3b76186735f1739645568e0ad67f9295abe35600aad24dcd6056be1",
+        "mmlu_high_school_biology": "7e2d1d957e600f33b2c3d25e9441f1ee7018dc79f793fc07a149eb9970dd4ffc",
+        "mmlu_high_school_chemistry": "866de0e226fe868207873d818dd3f1596546c2447912f797bdad4bbd6dc10f9f",
+        "mmlu_high_school_computer_science": "fbd9f819b3f765bcbe45e9c021e4d33f14bc9888e887b951f02270ad2c907c5f",
+        "mmlu_high_school_european_history": "1873b0fe951b66d364534fe4c39813259047d29c9ce75481cea250b9db330bf8",
+        "mmlu_high_school_geography": "5d6f9506ecf9af9686e8564ce4e55e4cbdefc4baf2fd49c489c0006c6961d7c0",
+        "mmlu_high_school_government_and_politics": "094d018f849ad12edafceddec7e1e237b87e5e4c09b44cb5cb8c3d7c5800a8e3",
+        "mmlu_high_school_macroeconomics": "a538710a206223c5e035fa0b0d0d43134c808d8849b89de442838f271cb99a8d",
+        "mmlu_high_school_mathematics": "31b75e6e502c355d9b7a2844c40f47d29fae4c6b4fcb00f51a30f5f6ea54dbc6",
+        "mmlu_high_school_microeconomics": "be778575896c7029a08c13ca79286a87759f08e87d502ed2c6af5e9f46274fbd",
+        "mmlu_high_school_physics": "facf686c6d2855f97d168438ece3d75be9b595a0b49e152d8021c520702face9",
+        "mmlu_high_school_psychology": "10ca649d844e298ee0ac411e5df235af13b15c475797319d4931836209f4b800",
+        "mmlu_high_school_statistics": "95c669b8acd94ae3dd55110638f9fae61b9a3b32f17c5b1b0d2180594081e064",
+        "mmlu_high_school_us_history": "53ae6cbdaa0fefa98ece2df79f748c1f429bca61fd878a9a8168202e5f445417",
+        "mmlu_high_school_world_history": "bb9f49f03d6f64f04d6c5b9abd15fa9253838d2c4bff9fc556886674096f3a53",
+        "mmlu_human_aging": "7bb88f1ac6d56724aaaac0403bc6e37184916fc8cd2e0e274750a8e86d2f38f2",
+        "mmlu_human_sexuality": "6a29050f74e9a1e918fccdd50ed52aaf1dd7649b4c7f7094fa9016bc3275f89e",
+        "mmlu_international_law": "a281e93a221755b3e56bc1755c7c7bc7c1e61f10d3a6ea432f392bb040fca766",
+        "mmlu_jurisprudence": "1d84f0fe35931b339a2ee468868a301343d97d5d0e6f3f0492e7d9683cedb6a6",
+        "mmlu_logical_fallacies": "fafbb72cdd65d866877015e0ea8124058bec2110240ff0f0845340fc7c7ec04d",
+        "mmlu_machine_learning": "d433dd4af0c0fbfee7c803c51a80ee38721634cec65d76efd7b6397ac6b314aa",
+        "mmlu_management": "b8bc94966c062c0b885b4ef2752a42204da697fb0ecaea27f1128a163424a40c",
+        "mmlu_marketing": "0768e8179fba441d12c0c8265e6f42ed3f911bc0f0f9c575127655a69f916f9e",
+        "mmlu_medical_genetics": "267605897457d3feec354f26bdf1b596b4a3db71b49e6c3675b33db7c443d16e",
+        "mmlu_miscellaneous": "1f33b308850498af42c771b10df7478b36ae170b2374ee79f5ed85f21612a794",
+        "mmlu_moral_disputes": "1a443576c2941dca2d953c8be7555c02bd9b50bfc8572d08fe8c9a10f43781ff",
+        "mmlu_moral_scenarios": "3f71319b6afac08e1dd524fe20c33e7210fb6dee638eba7bd0993838294a030e",
+        "mmlu_nutrition": "db5a8bdae9a9269731471dc70c0d2bae430d2e630c76ecb76f2857adb6e0f621",
+        "mmlu_philosophy": "9012a4c0123af4116a7bfbefa69c6b29f4e45f09c852f375244c55f2b0de6ac7",
+        "mmlu_prehistory": "17531e601cbc50d97e1be00b24a3017b92014aa6699a93352a52d35fb2f8fec9",
+        "mmlu_professional_accounting": "79d12710ee19fa8c1f99c3230a122b9265449553f7a13b0289623a2f35b4e8db",
+        "mmlu_professional_law": "bef0795160af5840b25e2216d6bd4906789974eb7958ef29d97ad5668ad4d258",
+        "mmlu_professional_medicine": "d2b89996ef3c1bb52b769d6af6dc4cb9905ed2d40f6d652aaedad863d5043320",
+        "mmlu_professional_psychology": "ac8ca5831b5a87901e88e20c853e3c220978b5770f918ebdf9823c75c6778892",
+        "mmlu_public_relations": "0acf9806727d101548f238f508b56f1d757588c41a97229164bb93b2d126e0a1",
+        "mmlu_security_studies": "85e3b32d0d9be3e2c117729f64059865c6d89412bd59c8d25bcd238c14466206",
+        "mmlu_sociology": "4b8b6f7bae333320a29e5bdbae08e82d2edca849d4399b2cacd091696a9f313a",
+        "mmlu_us_foreign_policy": "9ce60de2f673dda2bec0e46b2506a96d391cfaa9942758e3a5e52210c10b3e87",
+        "mmlu_virology": "61944b6e8e98a15a989944abd4480a19d6016588d4d3004dd0ef2617c3578a8f",
+        "mmlu_world_religions": "f636c481458eabd1091e5dcd2acac59e9ff5560d9e6e58572049ea8d99b8d9c9",
+        "cmmlu_agronomy": "422e08056b85bdf13295f2c2842f54287d698ecbda511bbb089ac4bc3a5f76a3",
+        "cmmlu_anatomy": "d17c7a4cd9305dc9969b7dc2a4dfaec7a209876fe6a999e8be43351b532e95b1",
+        "cmmlu_ancient_chinese": "219063a2bd625f987a7ce42fb220e3c81fcdf012190267ed7f1443f33a119e1e",
+        "cmmlu_arts": "4a224e8a3264206de3819cfeec1ffd00fbf2976cb88889494199b08c25e3c7e4",
+        "cmmlu_astronomy": "8cd7588a4e89d0a869712d084d66fad16842fbd714513d97c5046d82bcd2552d",
+        "cmmlu_business_ethics": "9aff716fee9420a6754dcb4d39fd4d59ca40b8ecd83239e5c22327a23b544983",
+        "cmmlu_chinese_civil_service_exam": "9a6b91ada81f988720e20a29367202126e03546a8eaac2a7fbe2da9f7e4b4e64",
+        "cmmlu_chinese_driving_rule": "b111e34f5f59002dbf7ab107fa25a403f7431db866cd3dca9e06d81e15661e57",
+        "cmmlu_chinese_food_culture": "4df6ba9ec083d6b9fa814c1010920c4adb90d97b60ad0257f00b92a463a274e6",
+        "cmmlu_chinese_foreign_policy": "365386bd6e34022db94df5df5f03047f0aad588da52fc9c26d978748ffec1d10",
+        "cmmlu_chinese_history": "6594513e7521215c0485310bfe6081caa1f381277a7ce43fe7687de32cc67794",
+        "cmmlu_chinese_literature": "883f37ff2918c3e3b13c5fc1de1bfe26fe319fa3702199e48acd01f8d5962c3e",
+        "cmmlu_chinese_teacher_qualification": "62b60b490199541798287a8b57055f3ac1a043b4cc9f24921b2da0331022f188",
+        "cmmlu_clinical_knowledge": "d75efd65412dc5ff68d9f74685aebca0d4c5cbba72b227d020c5440883449814",
+        "cmmlu_college_actuarial_science": "047c6c3820ee0c95476a2c322e002685933fe9de49cb7289662006ab66e7a285",
+        "cmmlu_college_education": "2f22c28ed173456d8b611a5d8933ce75ab1c71697c3b3297eac62acbdb142e18",
+        "cmmlu_college_engineering_hydrology": "2322b1ed29853e5f5160e686ff511dc7d3bb060d426891040d3c749b49448479",
+        "cmmlu_college_law": "65af374edc514580170f4d8625cd4963bbe4ba753dfbd936636d4797951282a3",
+        "cmmlu_college_mathematics": "a3f447a64795c479e1080262527d9bfd3496054edbd469be97b180be6d70e1be",
+        "cmmlu_college_medical_statistics": "31b2a0845911067e151d4a6b71d456ece243beb7114dbac64e1d0a4b15bd191d",
+        "cmmlu_college_medicine": "09a6b47fe6e1b6a15bccff27657a954b2bbee66dafb31e36d285de0714c69825",
+        "cmmlu_computer_science": "7ca011bfbe51eda6631e5b7104f3ff72dbf9fea3cfcfe5b67c3d7ecd93ffb827",
+        "cmmlu_computer_security": "d17d2ffd3d0d2eb55824f6990260edf89f224187cc02b64bdff2f05ded1a48f9",
+        "cmmlu_conceptual_physics": "86a6bb84453e1e8f3156b9381a57544318f39182a23677f50af2a9d4c6bd5fc0",
+        "cmmlu_construction_project_management": "5e7286a0b6fe04ee8b21b0f53b8343b6a8ae800762c11df9bfff0ea20c09c7e9",
+        "cmmlu_economics": "dcbcf0f096907550c227a9436d91d04e1bd0d647e0282dedac15f03159d2d4fc",
+        "cmmlu_education": "b5a28f1a658a04b94d813a3f300817ce7f9df485d97d2ef51f5ae6de9eb820a4",
+        "cmmlu_electrical_engineering": "e5c5e267d8e988b348ee8fd7a40924000b9185c96a6ac2158c73070db045d47e",
+        "cmmlu_elementary_chinese": "36ef0d092ce11882eba45369410abf06fc3a4a39cab96ca28a78521fc80b134c",
+        "cmmlu_elementary_commonsense": "f2a2b885fe4ab7b9b7ddec997eee6341c69b28a03b49454676614e1de59cb24b",
+        "cmmlu_elementary_information_and_technology": "06c227aed4e45e99347c78acfaf606776f3a54abe3e047097cc6ce961fdacdac",
+        "cmmlu_elementary_mathematics": "2be6e86a663e3fc286bbed3b99f0689db05ae589f7ea03d207d91b96b77a65a2",
+        "cmmlu_ethnology": "8fbf917aa061d799977f8da59d988882478c736965fba7e552581992a9e31026",
+        "cmmlu_food_science": "d0ba81c0061937108812b43afc6a99ff6ba20bf79c060dbb796b21631d42f287",
+        "cmmlu_genetics": "b38796fa1281a704ed4a565a555ddc8f41711a984c1ca1753ca84d70d740c733",
+        "cmmlu_global_facts": "80d4a57bb6009859881adc5678f4d12b2cfdb5cfaad74077ff7b899650e8a99c",
+        "cmmlu_high_school_biology": "c53b382b60913faed06466d6224568ff27205eb3b0b0a76ed2e61a87e49fb71f",
+        "cmmlu_high_school_chemistry": "bf0d241c4b1bedcdcdcaeba5c2c022351dd9fc91ab94c98fabdb3b8d1df794e2",
+        "cmmlu_high_school_geography": "17798ddf770c216f8a259a2cbbe3de4cd334a8ac93409ef5cd5a3daf57849e43",
+        "cmmlu_high_school_mathematics": "6507f3437e5d69d5ca89931afbc1fb963aaa35d70112f8a4ba97b994607e8996",
+        "cmmlu_high_school_physics": "a3dc855ae507b9a7c3837f9e84ae6b28356ab95af6be3cce0b44a953d9f22bd4",
+        "cmmlu_high_school_politics": "4514f1bfebb2d9713762c6237bfb4c09e1d8ba86845b3b109cc09c4f74228e6e",
+        "cmmlu_human_sexuality": "9579bdf8d7a375e3bbc1c97065e6b0823866b60d609daaf03da40e93c1300db5",
+        "cmmlu_international_law": "46a3d7ba0e21ec05fd8bf365ac801a06c9eb9855526a1832be18db23e3516d2d",
+        "cmmlu_journalism": "ddcc707833bca567f03158aece7bea6c54d9e06661f17f1bb110caa4083f6708",
+        "cmmlu_jurisprudence": "fcad73b50a73049bc26a475f70b1495c885ab71fb2c3eee9d76ab891576d7599",
+        "cmmlu_legal_and_moral_basis": "bf5a0dbdd433de01e8ee8fff134a4b1693cdc923306193496b9ce183067e9cf2",
+        "cmmlu_logical": "8c1e804e572636d665479a83d9d795525515c56f7869c2ccbb5640935b6eda29",
+        "cmmlu_machine_learning": "9645f29cddca4ec490a365810e082e96e9605920ef5fed3e7bddfa7eaae29691",
+        "cmmlu_management": "460d3f979285e54dd8151eaed38d91de05e93c527c7150ea9bb1132004751061",
+        "cmmlu_marketing": "ec73a2854feca6eaf61f48598e0103e12c28d491ec0d29ca0b9aaf3d8fabb79a",
+        "cmmlu_marxist_theory": "bb44569ce68719d8c3cbee720d6338d6973dab71270d62cf13dcfb87fedf8687",
+        "cmmlu_modern_chinese": "3872c70b64f565b986ff88812ada0116a4d9a76d5ed0461daba0374491f56cd1",
+        "cmmlu_nutrition": "73b825ede1b65e3536a619875a3eb2ab7361581f7883614189c22f48b03c3f61",
+        "cmmlu_philosophy": "a681a446f19ab90de32ce6c68237ec231da26aeb8bbb00d68cc3a8232c9b5a9e",
+        "cmmlu_professional_accounting": "c2673b2c0ab1104b43f34ec5336ee17b6b8b118342cb3d4e5d2ab6ae16f49bae",
+        "cmmlu_professional_law": "f113d46e9b97db20d539840fe8fc742f1648fa299ba1770b98573b0887c81f7c",
+        "cmmlu_professional_medicine": "bd9b6e3e329bbbb8f575d97d458e6e917ad7d696bea8b62d839b8db6c9e82dc2",
+        "cmmlu_professional_psychology": "e6eceb7bf1b34281c0a9f8976b7071783180d1872be09fe672cd4b40492a7bff",
+        "cmmlu_public_relations": "ac99764a037313fb877f3c800d214161874d4d9ad9f5ad6c35d3fcc5dd6b1fba",
+        "cmmlu_security_study": "6b2e00c99dca5c091e6f0232d55cdac372a3e94dc390da262744571e366b35c4",
+        "cmmlu_sociology": "73d357d32eb4dcc276432cb5d4bf1e71a448fd1a49e39fb552cb8ba95c791a79",
+        "cmmlu_sports_science": "8649b223c3855018414702c30a3dba29fe7cdb109f101d2c0ef6e72fedde919b",
+        "cmmlu_traditional_chinese_medicine": "4d932672b6dae5bf78fa1beacb8b73b8075f747f93b0e7af2bc8b67efb2d9257",
+        "cmmlu_virology": "852df75c0f92a37d3f19dafc46aef38c366a14733f4af55c4ff1b6bd640b332a",
+        "cmmlu_world_history": "b856f6573f4d979c7bf814aa300ae59efce04048740eab4dd88241efd68c208c",
+        "cmmlu_world_religions": "ec29885a283e948474497e37b02ea874b835492a0fd726751d21cb8a9aa66fac",
+        "gsm8k": "7cd1ab8c315261fbaa9892640e47ccc464d1bd4774cbd5cd3332b657e5af61a5",
+        "hellaswag": "501c6890d22f1bd10b27bd658f11e5f40a65d052dd0c14b5a0c1aadd3fbec29b",
+        "piqa": "31f68dd5e0f522e7fe415a7b780001c113adc59b24073b4b12b2b8fedc713f2e",
+        "winogrande": "3382657ebbdb90286922f0e3d2d145d0a2c9f1402494284feb2a206ae3377f10",
+        "boolq": "962c9066d2f0242be111ee26ec255c4aed5404c4f46c5b9511ff4bbea06b2698",
+        "arc_easy": "028fdb48efad72573d28470aa79cf9e4e2e6dd1476b3095e848b82a702bacf28",
+        "arc_challenge": "a181ce27eba18623143d2c09ac3246a6cb85b1cf9b7bad1fdb0d10101789dfa5"
+      },
+      "batch_sha256": {
+        "mmlu": "992743112e1f0efe8a2595eada7013c0f4029e6003e7bbac6b1494dc389fa575",
+        "cmmlu": "f1fb3a9ab2dccdfd164870f0b7aa9e8f42c4e525a574f79fc58bed925f4f3b57",
+        "gsm8k": "bdd8d2ca6996bbee2e18d40d04f56b773607dd4f6a39c8f9d3f262638701b71c",
+        "hellaswag": "3b01f783f77166f8f4bc98c57818b53a1ad56580a6a695a82aa84d1155828c68",
+        "piqa": "05c4e0758927d73fbb72993ad04a77929e9a5d121e077d6d9e1175aee85ae59d",
+        "winogrande": "717a36f5c1db7a969c38b9012c83b81883561e954ac022efeb6399c7d4f0b4a8",
+        "boolq": "4e1863c017b5e1166247f153cc3e4657e72edf540a2f08c6ab23cf2f9bfa7520",
+        "arc_easy": "652bfc0b7a9c0d0613f7e59b5e2bf899347c5b33bdf6ecd1f75bb1eec0e96636",
+        "arc_challenge": "f536d2317f4c8ed2858a9a2f0e52148cb27880be7362761b67fa2133d1d2e491"
+      },
+      "weights_sha256": "b6354998a10be29cc4dc6b136e89974d37eed3ee3027cfc733ebf5361c1bc5b6",
+      "kc": {
+        "0": {
+          "k": {
+            "scaling": "std",
+            "alpha": 4.0,
+            "center": "mean"
+          },
+          "v": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          }
+        },
+        "1": {
+          "k": {
+            "scaling": "std",
+            "alpha": 4.0,
+            "center": "zero"
+          },
+          "v": {
+            "scaling": "std",
+            "alpha": 0.5,
+            "center": "mean"
+          }
+        },
+        "2": {
+          "k": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          },
+          "v": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          }
+        },
+        "3": {
+          "k": {
+            "scaling": "std",
+            "alpha": 1.4142135623730951,
+            "center": "mean"
+          },
+          "v": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          }
+        },
+        "4": {
+          "k": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          },
+          "v": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          }
+        },
+        "5": {
+          "k": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          },
+          "v": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          }
+        },
+        "6": {
+          "k": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          },
+          "v": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          }
+        },
+        "7": {
+          "k": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          },
+          "v": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          }
+        },
+        "8": {
+          "k": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          },
+          "v": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          }
+        },
+        "9": {
+          "k": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          },
+          "v": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          }
+        },
+        "10": {
+          "k": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          },
+          "v": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          }
+        },
+        "11": {
+          "k": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          },
+          "v": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          }
+        },
+        "12": {
+          "k": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          },
+          "v": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          }
+        },
+        "13": {
+          "k": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          },
+          "v": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          }
+        },
+        "14": {
+          "k": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          },
+          "v": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          }
+        },
+        "15": {
+          "k": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          },
+          "v": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          }
+        },
+        "16": {
+          "k": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          },
+          "v": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          }
+        },
+        "17": {
+          "k": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          },
+          "v": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          }
+        },
+        "18": {
+          "k": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          },
+          "v": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          }
+        },
+        "19": {
+          "k": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          },
+          "v": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          }
+        },
+        "20": {
+          "k": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          },
+          "v": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          }
+        },
+        "21": {
+          "k": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          },
+          "v": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          }
+        },
+        "22": {
+          "k": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          },
+          "v": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          }
+        },
+        "23": {
+          "k": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          },
+          "v": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          }
+        },
+        "24": {
+          "k": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          },
+          "v": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          }
+        },
+        "25": {
+          "k": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          },
+          "v": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          }
+        },
+        "26": {
+          "k": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          },
+          "v": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          }
+        },
+        "27": {
+          "k": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          },
+          "v": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          }
+        },
+        "28": {
+          "k": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          },
+          "v": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          }
+        },
+        "29": {
+          "k": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          },
+          "v": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          }
+        },
+        "30": {
+          "k": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          },
+          "v": {
+            "scaling": "std",
+            "alpha": 1.4142135623730951,
+            "center": "mean"
+          }
+        },
+        "31": {
+          "k": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          },
+          "v": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          }
+        },
+        "32": {
+          "k": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          },
+          "v": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          }
+        },
+        "33": {
+          "k": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          },
+          "v": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          }
+        },
+        "34": {
+          "k": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          },
+          "v": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          }
+        },
+        "35": {
+          "k": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          },
+          "v": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          }
+        },
+        "36": {
+          "k": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          },
+          "v": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          }
+        },
+        "37": {
+          "k": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          },
+          "v": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          }
+        },
+        "38": {
+          "k": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          },
+          "v": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          }
+        },
+        "39": {
+          "k": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          },
+          "v": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          }
+        },
+        "40": {
+          "k": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          },
+          "v": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          }
+        },
+        "41": {
+          "k": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          },
+          "v": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          }
+        },
+        "42": {
+          "k": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          },
+          "v": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          }
+        },
+        "43": {
+          "k": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          },
+          "v": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          }
+        },
+        "44": {
+          "k": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          },
+          "v": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          }
+        },
+        "45": {
+          "k": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          },
+          "v": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          }
+        },
+        "46": {
+          "k": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          },
+          "v": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          }
+        },
+        "47": {
+          "k": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          },
+          "v": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          }
+        },
+        "48": {
+          "k": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          },
+          "v": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          }
+        },
+        "49": {
+          "k": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          },
+          "v": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          }
+        },
+        "50": {
+          "k": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          },
+          "v": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          }
+        },
+        "51": {
+          "k": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          },
+          "v": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          }
+        },
+        "52": {
+          "k": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          },
+          "v": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          }
+        },
+        "53": {
+          "k": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          },
+          "v": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          }
+        },
+        "54": {
+          "k": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          },
+          "v": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          }
+        },
+        "55": {
+          "k": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          },
+          "v": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          }
+        },
+        "56": {
+          "k": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          },
+          "v": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          }
+        },
+        "57": {
+          "k": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          },
+          "v": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          }
+        },
+        "58": {
+          "k": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          },
+          "v": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          }
+        },
+        "59": {
+          "k": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          },
+          "v": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          }
+        },
+        "60": {
+          "k": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          },
+          "v": {
+            "scaling": "amax",
+            "center": "zero",
+            "amax_target": 8.0
+          }
+        }
+      }
+    }
+  }
+}

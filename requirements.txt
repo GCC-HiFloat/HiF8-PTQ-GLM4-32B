@@ -1,0 +1,20 @@
+torch==2.9.0
+torch-npu==2.9.0.post2
+transformers==5.0.0
+huggingface-hub==1.33.0
+tilelang @ https://github.com/tile-ai/tilelang-ascend/releases/download/v0.1.1.010-release/tilelang-0.1.1.10%2Bubuntu.20.4.cann900-cp311-cp311-linux_aarch64.whl
+lm-eval==0.4.13
+datasets==5.0.1
+accelerate==1.15.0
+safetensors==0.8.0
+pandas==3.0.6
+PyYAML==6.0.3
+numpy==1.26.4
+scipy==1.13.1
+pyarrow==25.0.1
+attrs==24.2.0
+decorator==5.1.1
+psutil==6.0.0
+pytest==8.3.2
+pytest-xdist==3.6.1
+pybind11
